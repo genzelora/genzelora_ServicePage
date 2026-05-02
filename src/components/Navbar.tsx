@@ -34,7 +34,7 @@ export const Navbar = ({ onNavigate, activePage }: NavbarProps) => {
           <img
             src={logo}
             alt="Genzelora Logo"
-            className="w-32 h-20 object-contain transition-transform group-hover:scale-110"
+            className="w-20 h-14 object-contain transition-transform group-hover:scale-110"
             referrerPolicy="no-referrer"
           />
         </div>
